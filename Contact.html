@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="contact.css">
 </head>
 
-<body>
+<body id="top" class="contact-page">
 
 <header>        
     <nav>
@@ -26,15 +26,15 @@
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="member.html">Members</a></li>
-                    <li><a href="Contact.html">Contact</a></li>
+                    <li><a href="Contact.html" aria-current="page">Contact</a></li>
                 </ul>
             </div>
             <i class="fa fa-bars" id="side-menu" onclick="showMenu()"></i>
         </nav>
 
         <div class="text-container">
-            <h1>HONG KONG TAMANG GHEDUNG</h1>
-            <h2 id="sub-header">Connecting and Celebrating Our Culture</h2>
+            <h1>GET IN TOUCH</h1>
+            <h2 id="sub-header">Questions or ideas? We’d love to hear from you.</h2>
         </div>
         
     
@@ -42,7 +42,7 @@
 
 
 <main>
-    <h3>Get in Touch</h3>
+    <h3>Ways to Reach Us</h3>
     <p>If you have any questions or would like to get involved, please reach out to us:</p>
     
     
@@ -50,7 +50,7 @@
         
         <div class="contact-info-grid">
             <p>
-                <i class="fas fa-map-marker-alt"></i> <a href="#">Hong Kong, Central District</a>
+                <i class="fas fa-map-marker-alt"></i> <a href="https://maps.google.com/?q=Hong+Kong+Central+District" target="_blank" rel="noopener">Hong Kong, Central District</a>
             </p>
             <p>
                 <i class="fas fa-phone"></i> <a href="tel:+85284812271">+852 8481 2271</a>
@@ -60,7 +60,7 @@
             </p>
                         
             <p>
-                <i class="fas fa-envelope"></i> <a href="mailto:gurkha.forces@gmail.com">info@hktamangghedung.org</a>
+                <i class="fas fa-envelope"></i> <a href="mailto:info@hktamangghedung.org">info@hktamangghedung.org</a>
             </p>
         </div>
     </div>
@@ -68,7 +68,7 @@
 
 <footer>
     <p>&copy; 2025 Hong Kong Tamang Ghedung. All rights reserved.</p>    <div class="social-links">
-        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.facebook.com/profile.php?id=61554463016407" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
     </div>
     <p><a href="#top">Back to Top</a></p>
 </footer>
@@ -92,41 +92,36 @@
         changeLanguage(savedLang, true);
     }    
     
-    function changeLanguage(lang, isInitial = false) {
+    function changeLanguage(lang) {
             // Store language preference
             localStorage.setItem('language', lang);
             
             // Update button states
             const buttons = document.querySelectorAll('.lang-btn');
             buttons.forEach(btn => {
-                btn.classList.remove('active');
-                if ((!isInitial && btn === event.target) || 
-                    (isInitial && ((lang === 'np' && btn.textContent === 'नेपाली') || 
-                    (lang === 'en' && btn.textContent === 'English')))) {
-                    btn.classList.add('active');
-                }
+                btn.classList.toggle('active', btn.textContent.trim() === (lang === 'np' ? 'नेपाली' : 'English'));
             });
 
             const translations = {
                 'np': {
-                    'header': 'हङकङ तामाङ घेडुङ',
-                    'sub-header': 'हाम्रो संस्कृतिको संरक्षण र सम्बर्धन',
+                    'header': 'सम्पर्कमा रहनुहोस्',
+                    'sub-header': 'प्रश्न वा सुझाव छ? हामी तपाईंको कुरा सुन्न चाहन्छौं।',
                     'home-bar': 'गृह ',
                     'members-bar': 'सदस्य ',
                     'contact-bar': 'सम्पर्क',
-                    'contact-title': 'सम्पर्कमा रहनुहोस्',
+                    'contact-title': 'हामीलाई सम्पर्क गर्ने तरिका',
                     'contact-intro': 'यदि तपाईंसँग कुनै प्रश्न छ वा संलग्न हुन चाहनुहुन्छ भने, कृपया हामीलाई सम्पर्क गर्नुहोस्:',
                     'address':'हङकङ, मध्य जिल्ला',
                     'mobile-number': '+८५२ ८४८१ २२७१',
                     'facebook':'हङकङ तामाङ गेडुङ'
                 },
                 'en': {
-                    'header': 'HONG KONG TAMANG GHEDUNG',
-                    'sub-header': 'Connecting and Celebrating Our Culture',
+                    'header': 'GET IN TOUCH',
+                    'sub-header': 'Questions or ideas? We’d love to hear from you.',
                     'home-bar': 'Home',
                     'members-bar': 'Members',
                     'contact-bar': 'Contact',
-                    'contact-title': 'Get in Touch',
+                    'contact-title': 'Ways to Reach Us',
                     'contact-intro': 'If you have any questions or would like to get involved, please reach out to us:',
                     'address': 'Hong Kong, Central District',
                     'mobile-number': '+852 8481 2271',

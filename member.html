@@ -5,9 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Meet the members of Hong Kong Tamang Ghedung">    <link rel="preload" as="image" href="Swayambhunath.jpeg">
     <link rel="preload" as="image" href="result.png">
-    <link rel="preload" as="image" href="profile1.jpg">
-    <link rel="preload" as="image" href="profile2.jpg">
-    <link rel="preload" as="image" href="profile3.jpg">
     <title>Our Members - Hong Kong Tamang Ghedung</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +12,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
     <link rel="stylesheet" href="member.css">
 </head>
-<body>
+<body id="top" class="members-page">
 
     <header>        
         <nav>
@@ -28,7 +25,7 @@
                 <i class="fa fa-times" onclick="hideMenu()"></i>
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="member.html">Members</a></li>
+                    <li><a href="member.html" aria-current="page">Members</a></li>
                     <li><a href="Contact.html">Contact</a></li>
                 </ul>
             </div>
@@ -36,164 +33,133 @@
         </nav>
 
         <div class="text-container">
-            <h1>HONG KONG TAMANG GHEDUNG</h1>
-            <h2 id="sub-header">Connecting and Celebrating Our Culture</h2>
+            <h1>OUR MEMBERS</h1>
+            <h2 id="sub-header">Meet the people serving our community</h2>
         </div>
         
     
     </header>
-        <div class="members-grid">
-            <div class="member-card">
-                <img src="./Profile Img/Krishna Theeng.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Krishna Theeng Tamang</h3>
-                <p class="member-role">President</p>
-                <div class="member-social">
-                    <a href="https://www.facebook.com/theeng.krish.5" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+    <main class="member-directory">
+        <section class="member-group" aria-labelledby="executive-heading">
+            <h2 class="member-group-heading" id="executive-heading">Executive Committee</h2>
+            <div class="members-grid">
+                <div class="member-card executive-card" data-member-index="1">
+                    <img src="./Profile Img/Krishna Theeng.png" alt="Krishna Theeng Tamang" class="member-image">
+                    <h3 class="member-namme">Krishna Theeng Tamang</h3>
+                    <p class="member-role">President</p>
+                    <div class="member-social"><a href="https://www.facebook.com/theeng.krish.5" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a></div>
+                </div>
+                <div class="member-card executive-card" data-member-index="2">
+                    <img src="./Profile Img/Nil Kumar.png" alt="Nil Kumar Waiba" class="member-image">
+                    <h3 class="member-namme">Nil Kumar Waiba</h3>
+                    <p class="member-role">Vice President</p>
+                    <div class="member-social"><a href="https://www.facebook.com/nilkumar.waiba" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a></div>
+                </div>
+                <div class="member-card executive-card" data-member-index="3">
+                    <img src="./Profile Img/Waiba Kamali.png" alt="Waiba Kamali" class="member-image">
+                    <h3 class="member-namme">Waiba Kamali</h3>
+                    <p class="member-role">Vice President</p>
+                    <div class="member-social"><a href="https://www.facebook.com/kamaliwaiba1" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a></div>
+                </div>
+                <div class="member-card executive-card" data-member-index="5">
+                    <img src="./Profile Img/Mina Waiba.png" alt="Mina Waiba" class="member-image">
+                    <h3 class="member-namme">Mina Waiba</h3>
+                    <p class="member-role">Treasurer</p>
+                    <div class="member-social"><a href="https://www.facebook.com/mina.gurung.1291421" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a></div>
+                </div>
+                <div class="member-card executive-card" data-member-index="6">
+                    <img src="./Profile Img/Bijay.png" alt="Bijay Theeng" class="member-image">
+                    <h3 class="member-namme">Bijay Theeng</h3>
+                    <p class="member-role">Secretary</p>
+                    <div class="member-social"><a href="https://www.facebook.com/retrobj" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a></div>
                 </div>
             </div>
+        </section>
 
-            <div class="member-card">
-                <img src="./Profile Img/Nil Kumar.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Nil Kumar Waiba</h3>
-                <p class="member-role">Vice President</p>
-                <div class="member-social">
-                    <a href="https://www.facebook.com/nilkumar.waiba" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <section class="member-group" aria-labelledby="past-leadership-heading">
+            <h2 class="member-group-heading" id="past-leadership-heading">Past Leadership</h2>
+            <div class="members-grid">
+                <div class="member-card former-leader-card" data-member-index="4">
+                    <img src="./Profile Img/Mina Tamang.png" alt="Sushma Waiba" class="member-image">
+                    <h3 class="member-namme">Sushma Waiba</h3>
+                    <p class="member-role">Former President</p>
+                    <div class="member-social"><a href="https://www.facebook.com/sushma.waiba.7" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a></div>
                 </div>
             </div>
+        </section>
 
-            <div class="member-card">
-                <img src="./Profile Img/Waiba Kamali.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Waiba kamali</h3>
-                <p class="member-role">Vice President</p>
-                <div class="member-social">
-                    <a href="https://www.facebook.com/kamaliwaiba1" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <section class="member-group" aria-labelledby="advisors-heading">
+            <h2 class="member-group-heading" id="advisors-heading">Advisors</h2>
+            <div class="members-grid">
+                <div class="member-card advisor-card" data-member-index="13">
+                    <img src="./Profile Img/Lama SherBahadur.png" alt="Lama Sher Bahadur" class="member-image">
+                    <h3 class="member-namme">Lama Sher Bahadur</h3>
+                    <p class="member-role">Advisor</p>
+                </div>
+                <div class="member-card advisor-card" data-member-index="15">
+                    <img src="./Profile Img/JD Tamang.png" alt="JD Tamang" class="member-image">
+                    <h3 class="member-namme">JD Tamang</h3>
+                    <p class="member-role">Advisor</p>
+                </div>
+                <div class="member-card advisor-card" data-member-index="16">
+                    <img src="./Profile Img/Bharat Tamang.png" alt="Bharat Tamang" class="member-image">
+                    <h3 class="member-namme">Bharat Tamang</h3>
+                    <p class="member-role">Advisor</p>
                 </div>
             </div>
+        </section>
 
-            <div class="member-card">
-                <img src="./Profile Img/Mina Tamang.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Sushma Waiba</h3>
-                <p class="member-role">Former President</p>
-                <div class="member-social">
-                    <a href="https://www.facebook.com/sushma.waiba.7" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <section class="member-group" aria-labelledby="members-heading">
+            <h2 class="member-group-heading" id="members-heading">Members</h2>
+            <div class="members-grid">
+                <div class="member-card" data-member-index="7">
+                    <img src="./Profile Img/Dibya Lama.jpg" alt="Dibya Lama" class="member-image">
+                    <h3 class="member-namme">Dibya Lama</h3>
+                    <p class="member-role">Member</p>
+                    <div class="member-social"><a href="https://www.facebook.com/dibya.lama.568" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a></div>
+                </div>
+                <div class="member-card" data-member-index="8">
+                    <img src="./Profile Img/Yogesh Lama.png" alt="Yogesh Lama" class="member-image">
+                    <h3 class="member-namme">Yogesh Lama</h3>
+                    <p class="member-role">Member</p>
+                    <div class="member-social"><a href="https://www.facebook.com/yogesh.lama.620522" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a></div>
+                </div>
+                <div class="member-card" data-member-index="9">
+                    <img src="./Profile Img/Milan Tamang.png" alt="Milan Tamang" class="member-image">
+                    <h3 class="member-namme">Milan Tamang</h3>
+                    <p class="member-role">Member</p>
+                    <div class="member-social"><a href="https://www.facebook.com/milan.tamang.283946" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a></div>
+                </div>
+                <div class="member-card" data-member-index="10">
+                    <img src="./Profile Img/Dibya Moktan.jpg" alt="Dibya Moktan (Jyoti)" class="member-image">
+                    <h3 class="member-namme">Dibya Moktan (Jyoti)</h3>
+                    <p class="member-role">Member</p>
+                    <div class="member-social"><a href="https://www.facebook.com/dibyamoktan.dibyamoktan" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a></div>
+                </div>
+                <div class="member-card" data-member-index="11">
+                    <img src="./Profile Img/Pursotam Tamang.png" alt="Pursotam Tamang" class="member-image">
+                    <h3 class="member-namme">Pursotam Tamang</h3>
+                    <p class="member-role">Member</p>
+                </div>
+                <div class="member-card" data-member-index="12">
+                    <img src="./Profile Img/Saroj Singdan.png" alt="Saroj Singdan" class="member-image">
+                    <h3 class="member-namme">Saroj Singdan</h3>
+                    <p class="member-role">Member</p>
+                </div>
+                <div class="member-card" data-member-index="14">
+                    <img src="./Profile Img/Rakhi Yolmo.png" alt="Rakhi Yolmo" class="member-image">
+                    <h3 class="member-namme">Rakhi Yolmo</h3>
+                    <p class="member-role">Member</p>
+                    <div class="member-social"><a href="https://www.facebook.com/yolmorakhi1986" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a></div>
                 </div>
             </div>
-
-            <div class="member-card">
-                <img src="./Profile Img/Mina Waiba.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Mina Waiba</h3>
-                <p class="member-role">Treasury</p>
-                <div class="member-social">
-                    <a href="https://www.facebook.com/mina.gurung.1291421" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                </div>
-            </div>
-
-            <div class="member-card">
-                <img src="./Profile Img/Bijay.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Bijay Theeng</h3>
-                <p class="member-role">Secretary</p>
-                <div class="member-social">
-                    <a href="https://www.facebook.com/retrobj" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                </div>
-            </div>
-
-            
-            <div class="member-card">
-                <img src="./Profile Img/Dibya Lama.jpg" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Dibya Lama</h3>
-                <p class="member-role">Member</p>
-                <div class="member-social">
-                    <a href="https://www.facebook.com/dibya.lama.568" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                </div>
-            </div>
-
-            
-            <div class="member-card">
-                <img src="./Profile Img/Yogesh Lama.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Yogesh Lama</h3>
-                <p class="member-role">Member</p>
-                <div class="member-social">
-                    <a href="https://www.facebook.com/yogesh.lama.620522" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                </div>
-            </div>
-
-            
-            <div class="member-card">
-                <img src="./Profile Img/Milan Tamang.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Milan Tamang</h3>
-                <p class="member-role">Member</p>
-                <div class="member-social">
-                    <a href="https://www.facebook.com/milan.tamang.283946" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                </div>
-            </div>
-
-            <div class="member-card">
-                <img src="./Profile Img/Dibya Moktan.jpg" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Dibya Moktan (Jyoti)</h3>
-                <p class="member-role">Member</p>
-                <div class="member-social">
-                    <a href="https://www.facebook.com/dibyamoktan.dibyamoktan" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                </div>
-            </div>
-
-            <div class="member-card">
-                <img src="./Profile Img/Pursotam Tamang.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Pursotam Tamang</h3>
-                <p class="member-role">Member</p>
-                <div class="member-social">
-                    <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                </div>
-            </div>
-
-            <div class="member-card">
-                <img src="./Profile Img/Saroj Singdan.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Saroj Singdan</h3>
-                <p class="member-role">Member</p>
-                <div class="member-social">
-                    <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                </div>
-            </div>
-
-            <div class="member-card">
-                <img src="./Profile Img/Lama SherBahadur.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Lama Sher Bahadur</h3>
-                <p class="member-role">Advisor</p>
-                <div class="member-social">
-                    <a href="Lama SherBahadur" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                </div>
-            </div>
-            <div class="member-card">
-                <img src="./Profile Img/Rakhi Yolmo.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Rakhi Yolmo</h3>
-                <p class="member-role">Member</p>
-                <div class="member-social">
-                    <a href="https://www.facebook.com/yolmorakhi1986" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                </div>
-            </div>
-
-            <div class="member-card">
-                <img src="./Profile Img/JD Tamang.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">JD Tamang</h3>
-                <p class="member-role">Advisor</p>
-                <div class="member-social">
-                    <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                </div>
-            </div>
-
-            <div class="member-card">
-                <img src="./Profile Img/Bharat Tamang.png" alt="Member Name" class="member-image">
-                <h3 class="member-namme">Bharat Tamang</h3>
-                <p class="member-role">Advisor</p>
-                <div class="member-social">
-                    <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-                </div>
-            </div>
-        </div>
+        </section>
+    </main>
 
     <footer>
         <p>&copy; 2025 Hong Kong Tamang Ghedung. All rights reserved.</p>
     <div class="social-links">
-            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.facebook.com/profile.php?id=61554463016407" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
         </div>
         <p><a href="#top">Back to Top</a></p>
     </footer>
@@ -224,28 +190,27 @@
             changeLanguage(savedLang, true);
         }
         
-        function changeLanguage(lang, isInitial = false) {
+        function changeLanguage(lang) {
             // Store language preference
             localStorage.setItem('language', lang);
             
             // Update button states
             const buttons = document.querySelectorAll('.lang-btn');
             buttons.forEach(btn => {
-                btn.classList.remove('active');
-                if ((!isInitial && btn === event.target) || 
-                    (isInitial && ((lang === 'np' && btn.textContent === 'नेपाली') || 
-                    (lang === 'en' && btn.textContent === 'English')))) {
-                    btn.classList.add('active');
-                }
+                btn.classList.toggle('active', btn.textContent.trim() === (lang === 'np' ? 'नेपाली' : 'English'));
             });
 
             const translations = {
                 'np': {
-                    'header': 'हङकङ तामाङ घेडुङ',
-                    'sub-header': 'हाम्रो संस्कृतिलाई जोड्दै र उत्सव मनाउँदै',
+                    'header': 'हाम्रा सदस्यहरू',
+                    'sub-header': 'हाम्रो समुदायको सेवा गर्ने व्यक्तिहरूलाई भेट्नुहोस्',
                     'home-bar': 'गृह',
                     'members-bar': 'सदस्यहरू',
                     'contact-bar': 'सम्पर्क',
+                    'executive-heading': 'कार्यसमिति',
+                    'past-leadership-heading': 'पूर्व नेतृत्व',
+                    'advisors-heading': 'सल्लाहकारहरू',
+                    'members-heading': 'सदस्यहरू',
                     'member-name1': 'कृष्ण थिङ तामाङ',
                     'member-role1': 'अध्यक्ष',
                     'member-name2': 'निल कुमार वाइबा',
@@ -255,7 +220,7 @@
                     'member-name4': 'सुष्मा वाइबा',
                     'member-role4': 'पूर्व अध्यक्ष',
                     'member-name5':'मिना वाइबा',
-                    'member-role5':'कोष अध्यक्ष',
+                    'member-role5':'कोषाध्यक्ष',
                     'member-name6': 'विजय थिङ',
                     'member-role6': 'सचिव',
                     'member-name7': 'दिव्य लामा',
@@ -281,11 +246,15 @@
                     
                 },
                 'en': {
-                    'header': 'HONG KONG TAMANG GHEDUNG',
-                    'sub-header': 'Connecting and Celebrating Our Culture',
+                    'header': 'OUR MEMBERS',
+                    'sub-header': 'Meet the people serving our community',
                     'home-bar': 'Home',
                     'members-bar': 'Members',
                     'contact-bar': 'Contact',
+                    'executive-heading': 'Executive Committee',
+                    'past-leadership-heading': 'Past Leadership',
+                    'advisors-heading': 'Advisors',
+                    'members-heading': 'Members',
                     'member-name1': 'Krishna Theeng Tamang',
                     'member-role1': 'President',
                     'member-name2': 'Nil Kumar Waiba',
@@ -295,11 +264,11 @@
                     'member-name4': 'Sushma Waiba',
                     'member-role4': 'Former President',
                     'member-name5': 'Mina Waiba',
-                    'member-role5': 'Treasury',
+                    'member-role5': 'Treasurer',
                     'member-name6': 'Bijay Theeng',
                     'member-role6': 'Secretary',
                     'member-name7': 'Dibya Lama',
-                    'member-role7': 'Membee',
+                    'member-role7': 'Member',
                     'member-name8': 'Yogesh Lama',
                     'member-role8': 'Member',
                     'member-name9': 'Milan Tamang',
@@ -331,14 +300,20 @@
             navLinks[1].textContent = translations[lang]['members-bar'];
             navLinks[2].textContent = translations[lang]['contact-bar'];
 
+            document.getElementById('executive-heading').textContent = translations[lang]['executive-heading'];
+            document.getElementById('past-leadership-heading').textContent = translations[lang]['past-leadership-heading'];
+            document.getElementById('advisors-heading').textContent = translations[lang]['advisors-heading'];
+            document.getElementById('members-heading').textContent = translations[lang]['members-heading'];
+
             // Update member cards
             const memberCards = document.querySelectorAll('.member-card');
-            memberCards.forEach((card, index) => {
-                const nameKey = `member-name${index+1}`;
-                const roleKey = `member-role${index+1}`;
+            memberCards.forEach(card => {
+                const memberIndex = card.dataset.memberIndex;
+                const nameKey = `member-name${memberIndex}`;
+                const roleKey = `member-role${memberIndex}`;
 
-                card.querySelector('h3').textContent=translations[lang][nameKey];
-                card.querySelector('p').textContent=translations[lang][roleKey];   
+                card.querySelector('h3').textContent = translations[lang][nameKey];
+                card.querySelector('p').textContent = translations[lang][roleKey];
             });
         }
 

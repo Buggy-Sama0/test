@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="index.css">
 </head>
 
-    <body>
+    <body id="top">
 
         <header>
             <nav>
@@ -26,7 +26,7 @@
                 <div class="nav-bar" id="nav-bar">
                     <i class="fa fa-times" onclick="hideMenu()"></i>
                     <ul>
-                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html" aria-current="page">Home</a></li>
                         <li><a href="member.html">Members</a></li>
                         <li><a href="Contact.html">Contact</a></li>
                     </ul>
@@ -37,13 +37,17 @@
             <div class="text-container">
                 <h1>HONG KONG TAMANG GHEDUNG</h1>
                 <h2 id="sub-header">Connecting and Celebrating Our Culture</h2>
+                <div class="hero-actions">
+                    <a id="hero-members" href="member.html">Meet our members</a>
+                    <a id="hero-contact" href="Contact.html">Contact us</a>
+                </div>
             </div>
             
         </header>
 
         <section id="about">
             <h2>About Us</h2>
-            <img id="img-aboutUs" src="AbouUs.jpg">
+            <img id="img-aboutUs" src="AbouUs.jpg" alt="Tamang community members celebrating together">
             <p>The Tamang Community is a vibrant and diverse group dedicated to preserving, promoting, and celebrating the rich heritage and culture of the Tamang people. Our community is rooted in deep traditions, values, and a shared history that binds us together.</p>
 
             <p>Founded on the principles of unity, respect, and inclusivity, we aim to create a welcoming environment where every member feels valued and empowered.</p>
@@ -78,9 +82,9 @@
         </section>        <footer>
             <p>&copy; 2025 Tamang Community. All rights reserved.</p>
         <div class="social-links">
-                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61554463016407" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
             </div>
-            <p><a href="#about">Back to Top</a></p>
+            <p><a href="#top">Back to Top</a></p>
         </footer>
 
         <script>
@@ -106,12 +110,11 @@
             function changeLanguage(lang) {
 
                 localStorage.setItem("language", lang);
-                console.log(localStorage.getItem("language"));
-                
 
                 const buttons = document.querySelectorAll('.lang-btn');
-                buttons.forEach(btn => btn.classList.remove('active'));
-                //event.target.classList.add('active');                
+                buttons.forEach(btn => {
+                    btn.classList.toggle('active', btn.textContent.trim() === (lang === 'np' ? 'नेपाली' : 'English'));
+                });
                 const translations = {
                     'np': {
                         'home-bar':'गृह ',
@@ -119,6 +122,8 @@
                         'contact-bar':'सम्पर्क',
                         'header': 'हङकङ तामाङ घेडुङ',
                         'sub-header': 'हाम्रो संस्कृतिको संरक्षण र सम्बर्धन',
+                        'hero-members': 'हाम्रा सदस्यहरूलाई भेट्नुहोस्',
+                        'hero-contact': 'सम्पर्क गर्नुहोस्',
                         'about-title': 'हाम्रो बारेमा',
                         'about-text1': 'तामाङ समुदाय एक जीवन्त र विविध समूह हो जो तामाङ जनताको समृद्ध परम्परा र संस्कृतिको संरक्षण, प्रवर्द्धन र उत्सव मनाउन समर्पित छ। हाम्रो समुदाय गहिरो परम्परा, मूल्य र साझा इतिहासमा आधारित छ जसले हामीलाई एकसाथ बाँध्छ।',
                         'about-text2': 'एकता, सम्मान र समावेशिताको सिद्धान्तमा स्थापित, हामी हरेक सदस्यले मूल्यवान र सशक्त महसुस गर्ने स्वागतयोग्य वातावरण सिर्जना गर्न चाहन्छौं।',
@@ -143,6 +148,8 @@
                         'contact-bar':'Contact',
                         'header': 'HONG KONG TAMANG GHEDUNG',
                         'sub-header': 'Connecting and Celebrating Our Culture',
+                        'hero-members': 'Meet our members',
+                        'hero-contact': 'Contact us',
                         'about-title': 'About Us',
                         'about-text1': 'The Tamang Community is a vibrant and diverse group dedicated to preserving, promoting, and celebrating the rich heritage and culture of the Tamang people. Our community is rooted in deep traditions, values, and a shared history that binds us together.',
                         'about-text2': 'Founded on the principles of unity, respect, and inclusivity, we aim to create a welcoming environment where every member feels valued and empowered.',
@@ -174,6 +181,8 @@
                 // Head Section
                 document.querySelector('.text-container h1').textContent = translations[lang]['header'];
                 document.getElementById('sub-header').textContent = translations[lang]['sub-header'];
+                document.getElementById('hero-members').textContent = translations[lang]['hero-members'];
+                document.getElementById('hero-contact').textContent = translations[lang]['hero-contact'];
                 
                 // About section
                 document.querySelector('#about h2').textContent = translations[lang]['about-title'];
@@ -188,6 +197,7 @@
                 missionItems[0].textContent = translations[lang]['mission-list1'];
                 missionItems[1].textContent = translations[lang]['mission-list2'];
                 missionItems[2].textContent = translations[lang]['mission-list3'];
+                missionItems[3].textContent = translations[lang]['mission-list4'];
 
                 // Cultural section
                 document.querySelector('#about2 h2').textContent = translations[lang]['cultural-title'];

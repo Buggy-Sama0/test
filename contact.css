@@ -14,8 +14,9 @@
         
         header {
             padding: 20px 0;
-            min-height: 1000px;
+            min-height: clamp(360px, 54svh, 520px);
             width: 100%;
+            box-sizing: border-box;
             background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(Swayambhunath.jpeg);
             background-position: center;
             background-size: cover;
@@ -38,7 +39,7 @@
         }
 
         nav img {
-            height: 150px;
+            height: 112px;
             border-radius: 10px;
             margin-right: 20px;
             display: inline-block;
@@ -94,7 +95,7 @@
             width: 90%;
             color: #fff;
             position: absolute;
-            top: 50%;
+            top: 57%;
             left: 50%;
             transform: translate(-50%, -50%);
             text-align: center;
@@ -108,14 +109,26 @@
         }
 
         .text-container h1 {
-            font-size: 62px;
+            font-size: clamp(2.2rem, 4.8vw, 3.8rem);
             margin-bottom: 20px;
             text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
         }
 
         .text-container h2 {
-            font-size: 30px;
+            font-size: clamp(1.15rem, 2.4vw, 1.8rem);
             text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+        }
+
+        .nav-bar ul li a[aria-current="page"] {
+            color: #FFD700;
+        }
+
+        .contact-page header {
+            min-height: clamp(340px, 48svh, 460px);
+        }
+
+        .contact-page .text-container {
+            top: 72%;
         }
 
         .language-buttons {
@@ -148,10 +161,10 @@
 
         @media (max-width: 600px) {
             .text-container h1 {
-                font-size: 35px;
+                font-size: clamp(2rem, 8vw, 2.75rem);
             }
             .text-container h2 {
-                font-size: 15px;
+                font-size: clamp(1rem, 4vw, 1.25rem);
             }
             .nav-bar ul li {
                 display: block;
@@ -195,6 +208,15 @@
 
             .language-buttons {
                 margin: 10px 0;
+            }
+
+            nav img {
+                height: 88px;
+                margin-right: 8px;
+            }
+
+            .contact-page header {
+                min-height: 340px;
             }
 
             
@@ -316,10 +338,9 @@
 
         @media (max-width: 600px) {
             main {
-                margin: 0 15px;
+                margin: 32px 15px 48px;
                 padding: 30px 20px;
                 border-radius: 15px;
-                margin-top: 50px;
             }
 
             main h3 {
@@ -339,7 +360,7 @@
         footer {
             text-align: center;
             padding: 25px 0;
-            margin-top: 400px;
+            margin-top: 40px;
             background: #003366; /* Dark Green */
             color: #fff;
             position: relative;
